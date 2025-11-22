@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <!-- Link to External CSS File -->
+    <link rel="stylesheet" href="weatherapp.css">
+
+    <!-- Include Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container">
+        <h2>Weather Dashboard</h2>
+
+        <div class="weather-vocabulary">
+            <img src="https://www.shutterstock.com/image-vector/weather-climate-vocabulary-cute-cartoon-600nw-2289587793.jpg" alt="weather vocabulary" />
+        </div>
+
+        <div class="greeting">
+            <p id="greeting-text">Hello there!</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter city name..." />
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div class="weather-body">
+            <img id="weather-icon" src="https://openweathermap.org/img/wn/01d.png" alt="weather icon">
+            <p id="weather-info" class="description">Fetching weather...</p>
+            <p id="temp-div">Temp will show here</p>
+        </div>
+
+        <div class="weather-details">
+            <div class="humidity">
+                <i class="fas fa-tint"></i>
+                <div class="text">
+                    <span id="humidity-value">--</span>% Humidity
+                </div>
+            </div>
+            <div class="wind">
+                <i class="fas fa-wind"></i>
+                <div class="text">
+                    <span id="wind-value">--</span> m/s Wind Speed
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to External JavaScript File -->
+    <script src="weatherapp.js"></script>
+</body>
+</html>
